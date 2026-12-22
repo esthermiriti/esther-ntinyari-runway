@@ -90,7 +90,7 @@ The repository includes a GitHub Actions workflow at `.github/workflows/pages.ym
 
 Enable publishing in **Settings → Pages → Build and deployment → GitHub Actions**.
 
-Website: https://johnchege00.github.io/esther-ntinyari-runway/
+Website: https://esthermiriti.github.io/esther-ntinyari-runway/
 
 ## Related website
 
